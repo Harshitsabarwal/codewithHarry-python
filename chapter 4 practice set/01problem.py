@@ -1,0 +1,17 @@
+a=[]
+x1=input("enter a name:")
+a.append(x1)
+x2=input("enter a name:")
+a.append(x2)
+x3=input("enter a name:")
+a.append(x3)
+x4=input("enter a name:")
+a.append(x4)
+x5=input("enter a name:")
+a.append(x5)
+x6=input("enter a name:")
+a.append(x6)
+x7=input("enter a name:")
+a.append(x7) 
+
+print(a)
